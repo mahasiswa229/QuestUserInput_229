@@ -6,6 +6,8 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -46,7 +48,13 @@ fun FormDataDiri(modifier: Modifier)
                     selected = textJK == item,
                     onClick = {textJK == item},
                 ), verticalAlignment = Alignment.CenterVertically)
-                {}
+                {
+                    RadioButton(
+                        selected = textJK == item,
+                        onClick = {textJK == item}
+                    )
+                    Text( text = item)
+                }
             }
         }
     }
