@@ -3,6 +3,7 @@ package com.example.inputpengguna
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.getValue
 import java.lang.reflect.Modifier
 
 @Composable
@@ -14,4 +15,7 @@ fun FormDataDiri(modifier: Modifier)
 
     var nama by remember { mutableStateOf(value = "") }
     var alamat by remember { mutableStateOf(value = "") }
+    var jenis by remember { mutableStateOf(value = "") }
+
+
 }
