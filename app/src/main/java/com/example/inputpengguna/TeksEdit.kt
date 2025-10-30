@@ -20,6 +20,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.dimensionResource
+import androidx.compose.ui.res.stringResource
 import java.lang.reflect.Modifier
 
 @Composable
@@ -89,6 +90,8 @@ fun FormDataDiri(modifier: Modifier)
                 jenis = textJK
                 alamat = textAlamat
             }
-        ) { }
+        ) {
+            Text( text = stringResource(id = R.string.submit))
+        }
     }
 }
