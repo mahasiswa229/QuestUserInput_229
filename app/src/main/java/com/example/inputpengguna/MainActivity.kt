@@ -19,9 +19,10 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             InputPenggunaTheme {
+                // Scaffold digunakan sebagai container utama
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
+                    // Memanggil Composable FormDataDiri Anda
+                    FormDataDiri(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
@@ -30,18 +31,13 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
+// Hapus fungsi Greeting dan GreetingPreview karena kita sudah punya FormDataDiri
 
 @Preview(showBackground = true)
 @Composable
-fun GreetingPreview() {
+fun FormPreview() {
     InputPenggunaTheme {
-        Greeting("Android")
+        // Panggil FormDataDiri di Preview
+        FormDataDiri(modifier = Modifier)
     }
 }
