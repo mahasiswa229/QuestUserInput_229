@@ -73,8 +73,8 @@ fun FormDataDiri(modifier: Modifier)
 
         HorizontalDivider(
             modifier = Modifier.padding
-                (bottom = dimensionResource(30.dp),
-                top = dimensionResource(30.dp)
-        )
+                (bottom = dimensionResource(R.dimen.padding_medium),
+                top = dimensionResource(R.dimen.padding_medium)
+        ))
     }
 }
