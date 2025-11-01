@@ -175,6 +175,7 @@ fun FormDataDiri(modifier: Modifier) {
                     nama = textNama
                     jenis = textJK
                     alamat = textAlamat
+                    statusKawin = textSP
                 }
             ) {
                 Text(text = stringResource(id = R.string.submit))
