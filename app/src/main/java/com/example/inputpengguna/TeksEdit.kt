@@ -3,6 +3,7 @@ package com.example.inputpengguna
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -31,6 +32,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
+
 import com.example.inputpengguna.R // Ini penting untuk mengakses R.dimen dan R.string.submit
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -61,7 +63,10 @@ fun FormDataDiri(modifier: Modifier) {
         }
     ) { paddingValues ->
         Column(
-            modifier = Modifier.padding(top = 50.dp),
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(paddingValues)
+                .padding(horizontal =24.dp),
             verticalArrangement = Arrangement.Top,
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
