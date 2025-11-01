@@ -70,11 +70,19 @@ fun FormDataDiri(modifier: Modifier) {
             verticalArrangement = Arrangement.Top,
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
+            Spacer(modifier = Modifier.height(16.dp))
+
+            Text(
+                text = "NAMA LENGKAP",
+                fontWeight = FontWeight.Bold,
+                modifier = Modifier.align(Alignment.Start)
+            )
+
             OutlinedTextField(
                 value = textNama,
                 singleLine = true,
                 shape = MaterialTheme.shapes.large,
-                modifier = Modifier.width(width = 250.dp),
+                modifier = Modifier.fillMaxWidth(),
                 label = { Text(text = "Nama Lengkap") },
                 onValueChange = {
                     textNama = it
