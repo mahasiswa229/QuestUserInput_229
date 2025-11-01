@@ -170,12 +170,12 @@ fun FormDataDiri(modifier: Modifier) {
             )
             Button(
                 modifier = Modifier.fillMaxWidth(fraction = 1f),
-                enabled = textAlamat.isNotEmpty(),
+                enabled = textAlamat.isNotEmpty() && textSP.isNotEmpty(),
                 onClick = {
                     nama = textNama
                     jenis = textJK
                     alamat = textAlamat
-                    statusKawin = textSP
+                    status= textSP
                 }
             ) {
                 Text(text = stringResource(id = R.string.submit))
@@ -200,6 +200,7 @@ fun FormDataDiri(modifier: Modifier) {
                 Column(modifier = Modifier.padding(horizontal = 5.dp, vertical = 15.dp),) {
                     Text(text = "Nama   : " + nama, color = Color.White)
                     Text(text = "Gender : " + jenis, color = Color.White)
+                    Text(text = "Status : " + status, color = Color.White)
                     Text(text = "Alamat : " + alamat, color = Color.White)
                 }
             }
