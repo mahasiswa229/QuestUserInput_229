@@ -88,10 +88,21 @@ fun FormDataDiri(modifier: Modifier) {
                     textNama = it
                 }
             )
+
+            Spacer(modifier = Modifier.height(24.dp))
+
+            Text(
+                text = "JENIS KELAMIN",
+                fontWeight = FontWeight.Bold,
+                modifier = Modifier.align(Alignment.Start)
+            )
+
             Column {
                 gender.forEach { item ->
                     Row(
-                        modifier = Modifier.selectable(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .selectable(
                             selected = textJK == item,
                             onClick = {
                                 textJK = item
@@ -109,6 +120,18 @@ fun FormDataDiri(modifier: Modifier) {
                     }
                 }
             }
+
+            Spacer(modifier = Modifier.height(24.dp))
+
+            Text(
+                text = "STATUS PERKAWINAN",
+                fontWeight = FontWeight.Bold,
+                modifier = Modifier.align(Alignment.Start)
+            )
+
+
+            Spacer(modifier = Modifier.height(24.dp))
+
             OutlinedTextField(
                 value = textAlamat,
                 singleLine = true,
