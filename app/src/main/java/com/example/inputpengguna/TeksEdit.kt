@@ -56,24 +56,22 @@ fun FormDataDiri(modifier: Modifier) {
                 textNama = it
             }
         )
-        Row {
+        Column {
             gender.forEach { item ->
                 Row(
                     modifier = Modifier.selectable(
                         selected = textJK == item,
-                        // BARIS YANG HARUS DIUBAH (1)
                         onClick = {
                             textJK = item
-                        }, // UBAH: dari {textJK == item} menjadi {textJK = item}
+                        },
                     ), verticalAlignment = Alignment.CenterVertically
                 )
                 {
                     RadioButton(
                         selected = textJK == item,
-                        // BARIS YANG HARUS DIUBAH (2)
                         onClick = {
                             textJK = item
-                        } // UBAH: dari {textJK == item} menjadi {textJK = item}
+                        }
                     )
                     Text(text = item)
                 }
